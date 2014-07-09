@@ -9,6 +9,7 @@ However, clicking on the settings button reveals 2 options:
 ![](http://i.imgur.com/kTI9q1u.png)
 
 The first thing you'll probably want to do is add your Groupme Bot ID.  If you don't know what that is, please see the tutorial here:  https://dev.groupme.com/tutorials/bots.  Once you obtain the ID, please enter it here:
+
 ![](http://i.imgur.com/xBPwRwd.png)
 
 This will be stored in persistent data storage.  Entering a new Bot ID will overwrite what was previously there.
