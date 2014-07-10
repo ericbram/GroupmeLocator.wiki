@@ -14,3 +14,6 @@ The first thing you'll probably want to do is add your Groupme Bot ID.  If you d
 
 This will be stored in persistent data storage.  Entering a new Bot ID will overwrite what was previously there.
 
+Second, you want to add locations for which to track yourself!  Do this by going to the first option in the settings dropdown.  At this page, you can enter a colloquial name for the location you are tracking, as well as the acceptable radius for which you are to be considered in, or out of, that location.  The location itself will automatically be obtained for you at the time you click the Add Location button.  NOTE:  it is a good idea to add a location after you've been there for some time--depending on what type of location services you have enabled on your phone, the location services might not have updated to your most recent location if you have just arrived there.
+![](http://i.imgur.com/80n0hNR.png)
+
